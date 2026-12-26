@@ -1,0 +1,111 @@
+DESERT LANDSCAPE STUDIO — 3D PLANT MODEL MANAGER
+==============================================
+
+An updated optional Blender launcher for the December 9 Precision Update.
+It does NOT replace desert_landscape.py, saved designs, existing catalog
+files, artwork assets, or previous Blender associations.
+
+INSTALL
+1. Close Landscape Studio.
+2. Extract this manager update. Copy studio_blender.py,
+   plant_model_manager.py and blender_scene_worker.py NEXT TO your existing
+   desert_landscape.py. Replace the older versions of the two bridge files.
+3. Keep the separate Phoenix plant asset pack in a permanent folder.
+4. Run:
+       python3.14 studio_blender.py
+   The Blender menu now has 3D Plant Model Manager.
+   Blender itself must be installed; no pip-installed bpy is needed.
+
+BULK ASSIGN
+1. Open your actual garden design / catalog in Studio.
+2. Blender > 3D Plant Model Manager.
+3. Click Scan model folder. Select the extracted Phoenix_3D_Assets folder
+   (the folder with GLB, PNG, and plant_model_index.csv), or select multiple
+   GLB files in the file chooser. You can scan more than one folder.
+4. Review the proposed models. Matching uses normalized exact botanical
+   and common names, aliases and filenames. Conflicting names or multiple
+   best matches are marked ambiguous, not guessed. Manually assign them.
+5. Click Assign all proposed (or choose several rows and Assign selected
+   proposals). Associations save immediately and are reused in new sessions.
+6. Existing links are protected unless you explicitly allow replacement.
+7. For a single mismatch, select that row and Choose model. Remove
+   associations deletes links only, never the original model files.
+8. Preview model in Blender opens the selected model separately.
+
+TOP-DOWN ARTWORK
+The manager shows the current 2D image and matching PNG for a selected row.
+Apply top PNGs to all matched or selected rows embeds the corresponding
+transparent PNG in each catalog entry for 2D use.
+- Existing artwork is protected by default.
+- Check Replace existing 2D artwork only if you intend to change it.
+- Check Also update matching plants already placed in design to change
+  those existing placed copies too (project changes are undoable).
+- Save the current design normally; use Save reusable libraries to retain
+  the catalog in future sessions. Keep backups of original artwork.
+- Associations and optional PNG paths live separately in
+      ~/.desert_landscape_studio/blender_bridge.json
+  Back this up. Model paths are absolute, so use a stable folder or mount.
+
+The manager uses the original studio's Tkinter interface; Pillow is optional
+for thumbnails as before. The PNGs were rendered from actual 3D geometry.
+No models are downloaded from the web.
+
+TESTING
+Python syntax checked; exact matching tested on all 81 Phoenix starter
+rows; ambiguity protection tested; GLB landscape export tested headlessly
+with Blender 4.3.2. Tk desktop menu interactions could not be exercised
+in this headless environment. This is an add-on for the Precision Update;
+other independently modified Studio versions may need adaptation.
+
+NEW: MODEL-BASED 3D PREVIEW INSIDE STUDIO
+========================================
+
+This newer archive includes the full model manager update plus a model-
+based preview. Close Studio first. Copy all FIVE Python files next to
+desert_landscape.py; replace older bridge/manager files when asked:
+    studio_blender.py
+    plant_model_manager.py
+    blender_scene_worker.py
+    model_landscape_preview.py
+    blender_preview_worker.py
+
+Run the same command:
+    python3.14 studio_blender.py
+
+Choose View > 3D landscape preview (associated models), or use the same
+command under the Blender menu. The previous simple preview is available
+as View > Fast 3D preview (simple shapes).
+
+The window builds a private temporary scene from your current plan.
+It uses your existing saved model associations, actual GLB geometry,
+plant heights, spread, rotation, ground shapes and building heights.
+No Blender desktop window opens and no model data is changed.
+
+Controls:
+- Drag with left mouse to rotate and tilt; scroll to zoom.
+- Rotate, Tilt and Zoom sliders also work.
+- Top, Angled, Low angle and Fit buttons set the camera.
+- Auto render refreshes after a brief pause; uncheck it and choose
+  Render view to control background renders manually.
+- Draft is fastest. Normal and Detailed use more samples/resolution.
+- Refresh from plan rebuilds the temporary scene after editing the garden
+  or changing associations. The window does not follow plan edits live.
+- Save PNG saves the last completed view; Close cleans temporary files.
+- An unassociated plant uses a geometric placeholder. A missing model
+  file uses a placeholder and is identified in the status line.
+  If an existing file is corrupted or unsupported, the worker reports
+  the Blender error; use the manager to correct its association.
+
+This is an asynchronous rendered preview, not a real-time 3D viewport.
+Background Blender uses CPU Cycles to avoid requiring a GPU/OpenGL
+context, and caches the last 24 views. Complex gardens can take longer.
+For instant movement, use the fast simplified preview. For full editing,
+the usual Export and open in Blender is still available.
+No external bpy install is needed. Pillow improves image scaling but is
+optional if Tk can load PNG. The preview uses the existing bridge geometry
+and does not add ground photo textures, terrain, or sunken pool geometry.
+
+Tested with the actual Saguaro, Ironwood, Brittlebush and Aloe Vera GLBs
+from your Phoenix asset pack in Blender 4.3.2. Angled and top-down renders
+succeeded, as did repeated plants and missing-file fallback. Tk desktop
+interaction was not tested because this environment has no display.

@@ -1,0 +1,67 @@
+LANDSCAPE STUDIO — UPDATED PLANT MODEL MANAGER
+==============================================
+
+INSTALLING THE SMALL UPDATE (latest Complete Edition)
+Close Studio. Extract the update over the existing program folder,
+where studio_blender.py and desert_landscape.py are located.
+Replace plant_model_manager.py and studio_blender.py. Keep the docs folder.
+Do not replace or delete your assets, personal catalogs, or saved designs.
+Start Studio as usual: python3.14 studio_blender.py
+
+VIEW OR EDIT A PLANT
+1. Choose Blender > 3D Plant Model Manager.
+2. A first plant is automatically selected. Click another name or type part
+   of a name in Search. Use All plants to show the whole catalog.
+3. Stored plant art and its linked top-down PNG appear side by side. Click
+   Larger plant PNG for a bigger image. A missing image is labeled.
+4. Double-click a plant or click View selected plant in 3D.
+   Blender runs in the background and the rendered GLB appears inside Studio.
+   The first view uses draft quality. Drag to rotate; scroll to zoom.
+   Use Top, Angled, Low angle, and Fit, or the Rotate and Tilt sliders.
+   Switch to Normal or Detailed for more detail. Rendering takes time.
+   Reload model rebuilds the scene from the linked file.
+5. Edit plant details changes the plant name, category, botanical name,
+   mature spread/height, display color, water, sun, notes, source.
+   Click Apply. The reusable library is saved by default.
+   Existing placed copies keep their name and dimensions.
+   The mesh itself is not changed by editing these fields.
+6. Select for drawing returns to the plan with that plant selected.
+
+RESHAPING LEAVES, PADS, STEMS, OR BRANCHES
+Studio's preview is a viewer, not a mesh editor. Its dimensions scale
+the assembled model, not the individual leaves. For individual geometry:
+1. Select the plant, then click Edit mesh in Blender and confirm.
+   The model opens in Blender, selected and framed where possible.
+2. File > Save As to a separate working .blend file. Do not overwrite
+   the original model. Some original GLBs are shared by multiple plants.
+3. Select a leaf mesh in Object Mode. If all leaves are joined, Tab to
+   Edit Mode, hover over a connected leaf and use L to select linked
+   geometry. Deselect unrelated geometry first (Alt+A).
+4. Use G to move, R to rotate, S to scale. S followed by X, Y or Z
+   stretches along an axis. Individual vertices can be selected and
+   moved in Edit Mode; proportional editing (O) can produce a smooth
+   curved shape. Not every model has separately selectable leaves.
+5. Adjust materials using Blender's Material Properties if necessary.
+6. Return to Object Mode. Select the whole plant. File > Export >
+   glTF 2.0; choose glTF Binary (.glb) and a NEW filename, for example
+   agave_parryi_custom.glb. Export Selected Objects only if you selected
+   every part of the plant. Keep the exported GLB in a permanent folder.
+7. Back in Studio, select the same plant > Replace GLB > choose the
+   exported file. Confirm replacement. Preview it again.
+8. If you make a matching top-down transparent PNG in Blender, put it
+   alongside the GLB as agave_parryi_custom__top.png, or use Replace
+   top PNG to link it manually. An ordinary preview Save PNG contains
+   the ground; it is not automatically a transparent map symbol.
+
+ASSOCIATIONS AND SAFETY
+The bulk association options remain below the plant browser.
+Replace GLB changes only the association for the selected plant, not the
+original file. Save reusable libraries retains edited catalog entries.
+Model settings are separate from project files. Back up your designs and
+~/.desert_landscape_studio before major changes.
+No bpy installation is needed for the Studio Python interpreter. Blender
+must be installed as an application for actual GLB rendering/mesh editing.
+
+TESTING
+Python syntax and a headless Blender 4.3.2 single-plant GLB render were
+verified. A full live Tk desktop session was not available for testing.

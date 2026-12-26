@@ -1,0 +1,59 @@
+DESERT LANDSCAPE STUDIO — FEATHERY FOLIAGE & FLOWERS UPDATE
+=======================================================
+
+INSTALL (for the Complete Edition)
+1. Close Landscape Studio.
+2. Back up your current Phoenix_3D_Assets folder (particularly any models
+   you have personally customized).
+3. Extract this ZIP into the program folder containing studio_blender.py.
+   Allow replacement of the existing files under Phoenix_3D_Assets/GLB
+   and Phoenix_3D_Assets/PNG.
+4. Launch Studio as usual. These are replacement assets, not Python updates.
+   The existing bundled catalog links use the same filenames.
+5. Use Blender > 3D Plant Model Manager, select a plant, then View selected
+   plant in 3D. For the top-down plan, use the linked PNG artwork option.
+   If you linked a different custom model outside the pack, that link is
+   preserved; use Replace GLB / Replace top PNG only if you want to switch.
+   Your saved designs and catalog records are not overwritten by this update.
+
+NINE REVISED MODELS
+- Baja fairy duster (Calliandra californica): spreading upright shrub,
+  finely divided green foliage and red powder-puff flower filaments.
+- Fairy duster (Calliandra eriophylla): low, open shrub with paired
+  tiny leaflets and pink powder-puff flowers.
+- Velvet mesquite (Prosopis velutina): open gray-green leafy canopy,
+  two pinnae with multiple opposing leaflets; pale yellow catkins.
+- Texas honey mesquite (Prosopis glandulosa): somewhat drooping bright
+  green foliage with more widely spaced leaflets and yellow catkins.
+- Sweet acacia (Vachellia farnesiana): fine compound leaves and
+  golden yellow rounded flower heads.
+- Whitethorn acacia (Vachellia constricta): delicate compound leaves,
+  light-colored thorns and yellow flower heads.
+- Blackbrush acacia (Vachellia rigidula): smaller darker compound
+  foliage, thorns, and elongated pale yellow flower clusters.
+- Feather bush / desert fern (Lysiloma watsonii): exceptionally fine
+  fern-like foliage with many pinnae and leaflets, creamy flower heads.
+- Desert ironwood (Olneya tesota): broader gray-green once-pinnate
+  leaflets with clusters of pale pink-lavender pea-like blossoms.
+
+Each GLB is original procedural 3D geometry with separate editable
+leaflet meshes or connected leaf components, branches and flowers.
+Botanical details are stylized approximations for landscape visualization;
+leaflet and bloom sizes are slightly exaggerated for map/preview visibility.
+These represent flowering-season plants rather than every seasonal stage.
+Models are more detailed than before and may take longer to load/render.
+All top-down PNGs have transparent backgrounds and were rendered from
+their corresponding geometry.
+
+Botanical references:
+University of Arizona Campus Arboretum:
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=980
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=235
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=361
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=5
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=3
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=616
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=307
+https://apps.cals.arizona.edu/arboretum/taxon.aspx?id=190
+Arizona Native Plant Society:
+https://aznps.com/the-plant-list/?species=calliandra+eriophylla
