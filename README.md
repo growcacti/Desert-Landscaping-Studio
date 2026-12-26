@@ -1,5 +1,5 @@
 # Desert Landscape Studio — Complete Edition
-
+Note May not completely work as I can not get every thing needed uploaded.
 December 22, 2026. Complete consolidated distribution for MX Linux or Windows.
 No earlier Studio ZIP or separate plant model download is required.
 
