@@ -1,0 +1,62 @@
+LANDSCAPE STUDIO — LINUX PORTABLE EDITION
+December 26, 2026 • Intel/AMD x86-64 Linux
+
+START
+1. Extract the entire archive to a writable folder on a local Linux drive
+   (or external SSD with executable permissions). Keep all folders together.
+2. Open Landscape_Studio_Portable and double-click Start_Landscape_Studio.sh.
+   Choose Run/Execute if asked. Or from a terminal:
+      bash Start_Landscape_Studio.sh
+3. For diagnostics double-click Check_Runtime.sh or run it from a terminal.
+   Start_Blender.sh opens the bundled Blender directly.
+   Start_Plant_Database.sh opens the plant CSV manager.
+No pip install or bpy installation is required for the included runtimes.
+
+INCLUDED
+Complete Studio edition with the latest live 3D navigation and zoom update,
+feathery foliage improvements, all current bundled plant databases and
+114 GLBs with linked top-view PNGs, supplied gazebo/fountain/patio stones
+and palm, plus original materials and starter structures. The manuals are
+in docs/. New projects use the built-in library automatically.
+
+PORTABLE DATA
+Data/ contains the editable user profile, model associations, newly copied
+GLBs, top images, structure library and preferences. Projects/ is the
+default folder for saving/opening plans. The bundled assets remain under
+Phoenix_3D_Assets/, assets/, materials/ and Bundled_Structures/.
+Save reusable libraries in Studio to persist edits. GLB/PNG associations
+from other folders are copied into Data/plant_assets on saving a link.
+Other model formats (.gltf, .obj, .blend) may reference external textures
+or buffers; store those and their dependencies inside the portable folder
+and re-associate them for reliable moves. Use GLB where possible.
+
+COPY YOUR EXISTING PERSONAL LIBRARY (optional)
+Close both installations. Run Import_Existing_Profile.sh, choose the old
+~/.desert_landscape_studio folder (Ctrl+H reveals hidden folders in Dolphin).
+This copies the old profile, resets the Blender executable preference,
+copies reachable GLB/PNG links, and backs up an existing portable profile.
+Your old installation stays unchanged. Check links to any missing external
+assets. Copy your own saved design JSONs into Projects/ manually. The
+archive does not contain the personal edits on your PC that were never
+uploaded. For the supplied models open Structures; a fresh profile already
+includes the templates; existing profiles can use Import included models.
+
+MOVE TO ANOTHER PC
+Close Studio and Blender and copy the WHOLE Landscape_Studio_Portable
+folder. Database files and model links inside it are relative. Prefer ext4
+for Linux executable permissions. A USB drive mounted noexec cannot run
+native executables. If extraction removed mode bits, run:
+  chmod +x *.sh runtime/blender runtime/python3 runtime/bin/* runtime/lib/ld-linux-x86-64.so.2
+
+COMPATIBILITY
+Bundled Blender 4.3.2 and Python 3.13.5 are from Debian 13, with a
+private native loader/libraries and software Mesa where applicable.
+Tested here on Debian 13 x86-64. Older MX Linux 23/Debian 12 and other
+distributions are not certified; desktop drivers or kernel interfaces
+may differ. Blender uses CPU rendering; this build lacks OpenImageDenoise,
+so Studio disables denoising. If bundled Blender fails, choose your
+installed Blender in Studio > Blender > Set Blender executable.
+The official Linux Blender distribution is another option:
+https://www.blender.org/download/
+The desktop machine still needs a working graphical Linux session and
+compatible graphics drivers. This is not a Windows or ARM package.

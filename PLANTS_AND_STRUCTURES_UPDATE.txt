@@ -1,0 +1,60 @@
+LANDSCAPE STUDIO — PLANTS AND SUPPLIED STRUCTURE UPDATE
+
+Close Studio. Back up your existing program folder and your profile at
+~/.desert_landscape_studio. Extract this ZIP into the existing program
+folder (the folder containing studio_blender.py). Merge subfolders and
+replace matching files. Do NOT delete the old assets or GLBs.
+This patch is based on the Complete Edition (Dec 25), and does not
+replace the live 3D camera modules from the later updates.
+
+Start python3.14 studio_blender.py. The new plants appear in the Plants
+catalog with linked GLBs and top-down PNGs. Existing valid external
+custom links and personal library entries are retained. If you had
+manually associated another file, use the 3D Plant Model Manager to
+choose the new bundled version if you prefer it.
+
+For the provided gazebo, fountain, rock slab and patio stone:
+Open the Structures tab and click Import included models. This inserts
+only names that are not already present, including their pictures
+and model links. Select a template, then click the plan to place it.
+The palm is in Plants as Palm tree (user model). Scale dimensions in
+the database or placed object details to actual measurements.
+The stones have been reoriented to lie flat, in separate copies.
+Supplied geometry has not otherwise been intentionally reshaped.
+
+IMPORT A FOLDER OF YOUR OWN STRUCTURE FILES
+1. Put pool, gazebo, deck, etc. pictures (PNG/JPG/WEBP) and optional
+   GLB files into one folder, or subfolders. Matching stems such as
+   pool.png and pool.glb (or pool__top.png and pool.glb) link together.
+2. Structures > Import picture / GLB folder, select the folder.
+3. Review results. Matching existing template names and ambiguous
+   duplicate names are skipped, never overwritten.
+4. Select a template > Edit selected template to adjust its dimensions
+   in feet. Default dimensions are only illustrative. A GLB alone
+   works in 3D but needs an added top picture for plan artwork.
+5. For one new picture, use Add template > Browse image > Apply.
+   Use Associate GLB to link a model later.
+Plant/material art folders inside assets/ or materials/ also appear
+in View > Asset gallery. Files there are not automatically database entries.
+
+MODELS
+Parry agave, jojoba, desert marigold, Banana/Blue/Soaptree/Red Yucca
+(updated distinct leaves, trunks and flowering features);
+white, red, pink oleander; Red Bird of Paradise; Yellow Bird of Paradise;
+Mexican Bird of Paradise (distinct yellow-flowering tree); user palm.
+All generated plants are original illustrative models, not scans.
+Oleanders are modeled at a dwarf-size guide; all plant parts are poisonous.
+Palm species is unspecified. All supplied structure dimensions are estimates.
+The live 3D navigation mode uses simplified geometry and approximate
+material colors; Render view shows the actual full-detail texture/material.
+
+Botanical reference URLs:
+https://www.amwua.org/plants/jojoba
+https://www.amwua.org/plants/oleander
+https://www.amwua.org/plants/red-bird-of-paradise
+https://www.amwua.org/plants/yellow-bird-of-paradise
+https://www.amwua.org/plants/mexican-bird-of-paradise
+https://www.amwua.org/plants/banana-yucca
+https://www.amwua.org/plants/blue-yucca
+https://www.amwua.org/plants/soaptree-yucca
+https://aznps.com/the-plant-list/?species=baileya+multiradiata

@@ -1,0 +1,2 @@
+# Recommended for image processing, exports and 3D preview display.
+Pillow

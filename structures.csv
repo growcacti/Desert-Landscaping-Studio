@@ -1,0 +1,8 @@
+name,type,width_ft,depth_ft,height_ft,color,notes
+Rectangular pool,Pool,24,12,0,#54acc7,Water surface shown at grade
+Wood deck,Deck,16,12,1,#ae8055,
+Covered porch,Porch,16,8,9,#b6a18b,
+Pergola,Pergola,12,10,9,#a8876a,
+Paver patio,Patio,14,12,0,#c2a883,
+Garden shed,Shed,10,8,8,#a89588,
+Outdoor stair,Stairs,5,4,2,#ad9e90,

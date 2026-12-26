@@ -1,0 +1,33 @@
+DESERT LANDSCAPE STUDIO — COMPLETE EDITION
+
+Extract this ZIP into a new folder. Do not mix it with your older Python files.
+Open the extracted Desert_Landscape_Studio folder on MX Linux and run:
+
+    python3.14 studio_blender.py
+
+Or run start_linux.sh. On Windows use start_windows.bat.
+Do not run each .py file: they are modules used by the main program.
+
+Blender must be installed for 3D model-based previews; no separate bpy install.
+The 112 GLB files and their 112 map PNGs are already included.
+All 107 default plant entries already have GLB and PNG links. This works
+automatically with existing settings and projects, too. Your valid custom
+associations are kept; 12 older unidentified artwork entries use illustrative
+models. No bulk or individual association step is needed.
+Ground material photos, pool/deck template images, and selected hardscape
+image layers now appear in model-based 3D previews and Blender exports.
+Linked plant top-down PNGs are preferred automatically, including old projects.
+Use Blender > Plants needing artwork / models for unlinked custom plants.
+Use Blender > Apply linked top-down PNGs to database to replace stored art
+only if you want to save the new images permanently.
+
+Keep a backup of your old program folder, projects and user settings until
+you have checked everything. Read README.md for details.
+
+Use Structures > Associate GLB for reusable pool/deck models.
+Read Help > User manual (PDF) for the complete guide.
+
+Updated 3D Plant Model Manager: select a name, inspect the two plant
+pictures, view its actual GLB, or edit its details. Edit mesh in Blender
+opens the model for geometry changes such as leaf or branch shapes.
+See docs/PLANT_MODEL_MANAGER_GUIDE.txt for step-by-step instructions.
